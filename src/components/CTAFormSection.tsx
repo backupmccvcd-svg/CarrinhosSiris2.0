@@ -10,7 +10,7 @@ const models = [
   "Siris Abastecedor 150L",
   "Siris 25 (50L)",
   "Cesto Siris + Suporte",
-  "Não sei ainda – quero orientação",
+  "Não sei ainda, quero orientação",
 ];
 
 const CTAFormSection = () => {
@@ -165,7 +165,7 @@ const CTAFormSection = () => {
               </div>
               <div>
                 <p className="font-bold text-foreground">Horário</p>
-                <p className="text-sm text-muted-foreground">Seg-Sex 7h30 – 17h30</p>
+                <p className="text-sm text-muted-foreground">Seg-Sex 7h30 a 17h30</p>
               </div>
             </div>
 

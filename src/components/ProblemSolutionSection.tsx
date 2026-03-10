@@ -10,7 +10,7 @@ const problems = [
 ];
 
 const solutions = [
-  "Nunca enferruja – plástico de engenharia",
+  "Nunca enferruja, plástico de engenharia",
   "Leve e silencioso nas rodas",
   "Quase zero manutenção",
   "Design moderno e confortável",
